@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>ETF Daily Master - Relatório de Mercado</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📈 ETF Daily Master</h1>
+            <div class="header-info">
+                <p class="timestamp" id="timestamp"></p>
+                <div class="status-badge" id="market-status">Mercado Fechado</div>
+            </div>
+        </header>
+        <section class="control-panel">
+            <button class="btn btn--primary btn--lg" id="generate-report">
+                <span class="btn-text">Gerar Relatório ETF Daily</span>
+                <span class="btn-loading hidden">Gerando...</span>
+            </button>
+            <div class="progress-container hidden" id="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p class="progress-text" id="progress-text">Coletando dados do mercado...</p>
+            </div>
+        </section>
+        <div class="report-container hidden" id="report-container">
+            <!-- Sections will be dynamically filled -->
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

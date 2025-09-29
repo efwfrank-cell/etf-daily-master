@@ -1,0 +1,143 @@
+:root {
+  --color-background: #fcfcf9;
+  --color-primary: #2c5aa0;
+  --color-primary-light: #8bb7f6;
+  --color-text: #333;
+  --color-positive: #28a745;
+  --color-negative: #dc3545;
+  --color-warning: #ffc107;
+  --color-light-gray: #f2f2f2;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+  margin: 0;
+  padding: 2rem;
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-info {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.status-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  background-color: var(--color-primary-light);
+  color: white;
+  font-weight: 600;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.btn--primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.8rem 2rem;
+}
+
+.btn--primary:hover {
+  background-color: var(--color-primary-light);
+}
+
+.progress-container {
+  margin-top: 1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: var(--color-light-gray);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--color-primary);
+  width: 0;
+  transition: width 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+.report-container {
+  margin-top: 2rem;
+}
+
+.report-section {
+  background: white;
+  border-left: 6px solid var(--color-primary);
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  border-radius: 6px;
+}
+
+.report-section h2 {
+  margin-top: 0;
+  color: var(--color-primary);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.table th {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.positive {
+  color: var(--color-positive);
+  font-weight: bold;
+}
+
+.negative {
+  color: var(--color-negative);
+  font-weight: bold;
+}
+
+.warning {
+  color: var(--color-warning);
+  font-weight: bold;
+}
+
+.analyst-comment {
+  padding: 1rem;
+  background-color: #e8f4f8;
+  margin-top: 1rem;
+  border-left: 6px solid #17a2b8;
+  font-style: italic;
+  color: #115162;
+}
